@@ -1,41 +1,94 @@
-doc "Awesome Name" {
+doc "Awesome France Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in France, covering official tourism portals, rail networks, regional guides, cultural itineraries, and remote work resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | France is a celebrated Western European destination renowned for its fine arts, historic châteaux, diverse wine regions, Alpine peaks, and Mediterranean and Atlantic coasts. This list is intended for cultural travelers, culinary enthusiasts, art historians, and wine-tour visitors.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential government entry portals, tourism boards, and heritage sites across France.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Explore France (France.fr)](https://www.france.fr/en/) - Official national tourism board portal featuring regional itineraries, cultural guides, and sustainable travel tips.
+    | - [France Diplomatie - Visas](https://france-visas.gouv.fr/) - Official official visa portal for entry requirements, Schengen regulations, and short-stay applications.
+    | - [Centre des Monuments Nationaux](https://www.monuments-nationaux.fr/en) - Official administration managing over 100 historic monuments, châteaux, and national landmarks across France.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating high-speed rail lines, international Eurostar connections, domestic flights, and regional transport.
+    |
+    | - [SNCF Connect](https://www.sncf-connect.com/en-en) - Official national booking platform for TGV INOUI, OUIGO, Intercités, and regional TER train tickets.
+    | - [Eurostar](https://www.eurostar.com/) - High-speed international rail network connecting Paris and Lille with London, Brussels, Amsterdam, and Cologne.
+    | - [Île-de-France Mobilités (RATP)](https://www.iledefrance-mobilites.fr/) - Official transit guide for managing metro, RER, bus, and tram networks in Paris and surrounding regions.
+    | - [Air France](https://www.airfrance.com/) - National flag carrier operating extensive domestic routes and international long-haul flights into major hubs like Paris-Charles de Gaulle (CDG).
+  }
+
+  section "Destinations & Regions" {
+    section "Paris & Île-de-France" {
+      | - [Office du Tourisme de Paris](https://www.parisinfo.com/) - Official visitor portal for the capital detailing museum passes, exhibitions, neighborhood guides, and dining.
+      | - [Château de Versailles Official](https://en.chateauversailles.fr/) - Official visitor portal for booking timed-entry passes to the palace, gardens, and Trianon estate.
+    }
+
+    section "Provence & French Riviera (Côte d'Azur)" {
+      | - [Provence-Alpes-Côte d'Azur Tourism](https://www.provence-alpes-cotedazur.com/) - Regional travel hub covering lavender fields, the Verdon Gorge, and coastal Mediterranean towns.
+      | - [Nice Côte d'Azur Tourism](https://www.explorenicecotedazur.com/) - Official guide for exploring Nice, Promenade des Anglais, and nearby Riviera villages.
+    }
+
+    section "Bordeaux & Nouvelle-Aquitaine" {
+      | - [Bordeaux Tourism & Conventions](https://www.bordeaux-tourism.com/) - Official visitor guide for Bordeaux wine heritage, the Cité du Vin, and historic port architecture.
+      | - [Biarrritz Basque Country Tourism](https://www.tourisme-biarrritz.pyrenees-atlantiques.fr/) - Regional guide for surfing coasts, Basque gastronomy, and Pyrenean foothill towns.
+    }
+
+    section "Normandy & Brittany" {
+      | - [Normandy Tourism Board](https://en.normandie-tourisme.fr/) - Official travel planner for Mont Saint-Michel, D-Day landing beaches, and impressionist coastal towns (Étretat, Honfleur).
+      | - [Brittany Tourism (Tourisme Bretagne)](https://www.brittanytourism.com/) - Regional visitor guide for medieval walled cities, coastal paths (GR 34), and megalithic sites.
+    }
+
+    section "Alps & Mountain Regions" {
+      | - [Mont Blanc Natural Resort](https://www.montblancnaturalresort.com/) - Official visitor portal for Chamonix Valley alpine lifts, hiking trails, and mountaineering guides.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers, freelancers, and remote tech professionals in France.
+    |
+    | - [Welcome to France (Business France)](https://www.welcometofrance.com/) - Official government portal providing guidance on talent passports, remote worker visas, and tax regulations.
+    | - [Station F](https://stationf.co/) - World's largest startup campus based in Paris, offering incubator programs, networking, and coworking infrastructure.
+  }
+
+  section "Safety & Practical Etiquette" {
+    | Practical advice on emergency contacts, tipping customs, and health services.
+    |
+    | - [112 European Emergency Number](https://www.interieur.gouv.fr/) - Direct single European emergency hotline for police, fire, and medical assistance.
+    | - [France IntervieSecours (SOS Urgences)](https://www.interieur.gouv.fr/) - Official safety guidelines and emergency medical services directory.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +99,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
